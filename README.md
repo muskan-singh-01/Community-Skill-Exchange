@@ -61,6 +61,23 @@ The platform connects people who want to teach with people who want to learn, en
 - My Reviews
 - Admin Panel
 
+## Application Screenshots
+
+### 1. Home Page
+![Home Page](screenshots/home.png)
+
+### 2. Resident Dashboard
+![Resident Dashboard](screenshots/dashboard.png)
+
+### 3. Explore Skills
+![Explore Skills](screenshots/explore-skills.png)
+
+### 4. Admin Panel
+![Admin Panel](screenshots/admin-panel.png)
+
+### 5. My Bookings
+![My Bookings](screenshots/my-bookings.png)
+
 ## Technologies Used
 
 | Technology | Purpose |
@@ -151,11 +168,17 @@ Community_Skill_Exchange/
 │   ├── test_workflow.py
 │   └── check_*.py
 │
+├── screenshots/
+│   ├── home.png
+│   ├── dashboard.png
+│   ├── explore-skills.png
+│   ├── admin-panel.png
+│   └── my-bookings.png
+│
 ├── exports/
 ├── pages/
 ├── utils/
 │
-├── .env
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
@@ -168,13 +191,23 @@ Community_Skill_Exchange/
 
 Download or clone the project to your local computer.
 
-### 2. Create a Virtual Environment
+```bash
+git clone https://github.com/muskan-singh-01/Community-Skill-Exchange.git
+```
+
+### 2. Navigate to Project Directory
+
+```bash
+cd Community-Skill-Exchange
+```
+
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 3. Activate the Virtual Environment
+### 4. Activate the Virtual Environment
 
 Windows PowerShell:
 
@@ -182,13 +215,13 @@ Windows PowerShell:
 .\venv\Scripts\Activate.ps1
 ```
 
-### 4. Install Dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Setup MySQL Database
+### 6. Setup MySQL Database
 
 1. Open MySQL Workbench.
 2. Create a database named `community_skill_exchange`.
@@ -204,7 +237,7 @@ pip install -r requirements.txt
 
 **Note:** Execute the schema on a fresh database setup. It uses `CREATE TABLE IF NOT EXISTS` and does not delete existing tables.
 
-### 6. Configure Environment Variables
+### 7. Configure Environment Variables
 
 Create a `.env` file in the project root.
 
@@ -221,7 +254,7 @@ A sample configuration is available in `.env.example`.
 
 **Important:** Never upload your actual `.env` file or database password to GitHub.
 
-### 7. Run the Application
+### 8. Run the Application
 
 ```bash
 streamlit run app.py
